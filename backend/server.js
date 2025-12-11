@@ -11,6 +11,7 @@ app.use(express.json());
 
 app.use('/api/books', require('./routes/books'));
 app.use('/api/members', require('./routes/members'));
+app.use('/api/borrow', require('./routes/borrow'));
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: 'Library service is functional' });
